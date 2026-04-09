@@ -1,0 +1,27 @@
+#myh1{
+    font-size: 5rem;
+}
+
+#myButton{
+    font-size: 4rem;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+
+}
+
+.enabled{
+    background-color: #09c4c4;
+    color: white;
+}
+
+.hover{
+    box-shadow: 0 0 10px green;
+    font-weight: bold;
+}
+
+.disabled{
+    background-color: hsl(223, 86%, 41%);
+    color:  hsl(223, 46%, 38%);;
+}

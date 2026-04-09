@@ -1,0 +1,16 @@
+[{
+    "name":"Nur Mohammad",
+    "age" : 24,
+    "isEmployed":false
+},
+{
+    "name":"Shihab",
+    "age" : 33,
+    "isEmployed":true
+},
+{
+    "name":" Mohammad Ali",
+    "age" : 22,
+    "isEmployed":false
+}
+]

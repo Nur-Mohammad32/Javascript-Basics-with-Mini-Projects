@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="game-page">
+        <section class="game-card">
+            <h1>🎯 Number Guessing Game</h1>
+            <p class="subtitle">Try to guess the secret number between <strong>1</strong> and <strong>100</strong>.</p>
+
+            <label for="guessInput">Enter your guess</label>
+            <div class="input-row">
+                <input type="number" id="guessInput" min="1" max="100" placeholder="1 - 100">
+                <button id="guessBtn">Guess</button>
+            </div>
+
+            <p id="message" class="message">Start guessing to play!</p>
+
+            <div class="stats">
+                <span>Attempts: <strong id="attemptCount">0</strong></span>
+                <button id="newGameBtn" class="secondary">New Game</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
